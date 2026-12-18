@@ -1,4 +1,4 @@
-FROM quay.io/vektorcloud/go:1.18
+FROM golang:1.26-alpine
 
 RUN apk add --no-cache make
 
